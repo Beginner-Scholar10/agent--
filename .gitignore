@@ -1,0 +1,21 @@
+# Python __pycache__
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ChromaDB 持久化目录
+chroma_db/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

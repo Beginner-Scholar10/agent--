@@ -1,0 +1,24 @@
+# ============================================================
+# 生物学家对话助手 —— Backend 依赖
+# ============================================================
+fastapi>=0.100.0
+uvicorn[standard]>=0.20.0
+pydantic>=2.0.0
+python-multipart>=0.0.5
+
+# LangChain 生态（v1.3+，Agent 需配合 LangGraph 使用）
+langchain>=1.0.0
+langchain-community>=0.3.0
+langchain-chroma>=0.1.0
+langchain-text-splitters>=0.3.0
+chromadb>=0.4.0
+
+# LangGraph（提供 create_react_agent）
+langgraph>=1.0.0
+
+# 通义千问 DashScope SDK（qwen3-max / text-embedding-v4）
+dashscope>=1.10.0
+
+# 文档解析
+pypdf>=3.0.0
+python-docx>=1.0.0
